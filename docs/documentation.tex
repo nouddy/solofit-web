@@ -1,0 +1,91 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[slovene]{babel}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=2.3cm]{geometry}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\hypersetup{colorlinks=true,linkcolor=black,urlcolor=blue}
+\graphicspath{{screenshots/}}
+\setlist{itemsep=2pt,topsep=4pt}
+\title{\textbf{SoloFit}\\Tehnična dokumentacija spletne strani}
+\author{Dino Nuhanović \and Mark Kac \and Aleksa Kosanović}
+\date{Maribor, december 2026}
+\begin{document}
+\maketitle
+\tableofcontents
+\newpage
+\section{Uvod}
+SoloFit je slovensko podjetje s sedežem v Mariboru, ki razvija istoimensko mobilno aplikacijo za fitnes in zdrav življenjski slog. Aplikacija je namenjena začetnikom in izkušenim športnikom ter združuje načrte vadbe, beleženje treningov, spremljanje prehrane, statistiko napredka, motivacijske izzive in opomnike.
+Namen spletne strani je obiskovalcem na enem mestu predstaviti aplikacijo, njene funkcionalnosti in pakete ter omogočiti dostop do informacij za prenos aplikacije in stik s podjetjem. Izvedba sledi priloženim žičnim modelom: domača stran, funkcionalnosti, paketi ter prenos in kontakt. Dodana je tudi podstran O nas, ki je navedena v skupni navigaciji.
+\section{Opis spletne strani in podstrani}
+\subsection{Domov}
+Datoteka \texttt{index.html} predstavi SoloFit z glavnim naslovom, kratkim opisom, gumboma za prenos in pregled funkcionalnosti. Sledijo štiri kartice s ključnimi prednostmi ter predstavitvena mnenja uporabnikov. Povezavi vodita na funkcionalnosti in prenos aplikacije.
+\subsection{Funkcionalnosti}
+Datoteka \texttt{funkcionalnosti.html} predstavi pet sklopov: načrte vadbe, beleženje treningov, prehrano in kalorije, statistiko in grafe ter izzive in opomnike. Vsak sklop vsebuje opis in shematski prikaz zaslona aplikacije.
+\subsection{Paketi}
+Datoteka \texttt{paketi.html} prikazuje pakete Free, Premium in Pro. Obiskovalec lahko preklopi med mesečnim in letnim prikazom cen. Na dnu so pogosta vprašanja, ki se odpirajo z elementi HTML \texttt{details} in \texttt{summary}.
+\subsection{O nas}
+Datoteka \texttt{onas.html} predstavi podjetje, njegovo poslanstvo, vizijo in vrednote. Povezana je z vsemi ostalimi stranmi prek skupne navigacije.
+\subsection{Prenos in kontakt}
+Datoteka \texttt{kontakt.html} vsebuje predstavitev prenosa aplikacije, povezavi do trgovin (trenutno predstavitveni povezavi), nadomestni prikaz QR kode ter kontaktni obrazec. Obrazec preveri obvezna polja in prikaže potrditev v brskalniku. Za dejansko pošiljanje sporočil bi bila potrebna strežniška storitev.
+\section{Struktura projekta}
+\begin{verbatim}
+solofit-web/
+|-- index.html
+|-- funkcionalnosti.html
+|-- paketi.html
+|-- onas.html
+|-- kontakt.html
+|-- style.css
+|-- script.js
+|-- README.md
+|-- .gitignore
+|-- images/
+|-- wireframe/
+|-- docs/
+|   |-- documentation.tex
+|   |-- documentation.pdf
+|   `-- screenshots/
+`-- .github/workflows/deploy.yml
+\end{verbatim}
+Datoteke HTML vsebujejo vsebino posameznih podstrani. \texttt{style.css} določa skupno oblikovanje in odzivno postavitev. \texttt{script.js} upravlja mobilno navigacijo, preklop cen in demonstracijsko potrditev kontaktnega obrazca. Mapa \texttt{wireframe} vsebuje izvirne žične modele. Mapa \texttt{docs} vsebuje to dokumentacijo in posnetke zaslona.
+\section{Uporabljene tehnologije in orodja}
+\begin{itemize}
+\item HTML5 – semantična struktura in vsebina strani.
+\item CSS3 – barve, tipografija, postavitev in odzivnost.
+\item JavaScript – interaktivni elementi (navigacija, cenik, obrazec).
+\item Git in GitHub – nadzor različic in sodelovanje na ločenih vejah.
+\item GitHub Pages – gostovanje statične spletne strani.
+\item GitHub Actions – samodejna objava ob spremembah na veji \texttt{main}.
+\item LaTeX – priprava tehnične dokumentacije.
+\end{itemize}
+\section{Povezave med stranmi}
+Glava vseh strani vsebuje povezave Domov, Funkcionalnosti, Paketi, O nas in Kontakt ter poudarjen gumb Prenesi aplikacijo. Noga strani ponavlja pomembne povezave in kontaktni e-poštni naslov. Gumbi na domači strani vodijo na funkcionalnosti oziroma na razdelek za prenos. Gumbi paketov vodijo na prenos aplikacije.
+\section{Prenos projekta in lokalni zagon}
+Projekt prenesemo z ukazom:
+\begin{verbatim}
+git clone https://github.com/nouddy/solofit-web.git
+cd solofit-web
+\end{verbatim}
+Datoteko \texttt{index.html} lahko odpremo neposredno v brskalniku. Alternativno zaženemo lokalni strežnik z ukazom \texttt{python -m http.server 8000} in odpremo naslov \url{http://localhost:8000}. Za delovanje statične strani niso potrebne dodatne knjižnice.
+\section{Navodila za uporabo}
+Obiskovalec se po strani premika prek navigacije v glavi. Na domači strani spozna namen aplikacije in izbere pregled funkcionalnosti ali prenos. Na strani Funkcionalnosti prebere opise posameznih orodij. Na strani Paketi primerja brezplačni in plačljiva paketa ter preklopi prikaz cen med mesečnim in letnim obračunom; vprašanja odpre s klikom na posamezno vrstico. Na strani O nas prebere poslanstvo, vizijo in vrednote podjetja. Na strani Kontakt izbere povezavo za prenos ali izpolni ime, e-pošto in sporočilo ter označi soglasje. Po oddaji demonstracijskega obrazca se v brskalniku prikaže potrditev; podatki se ne pošljejo na strežnik.
+\section{Posnetki zaslona}
+Priložene slike so vizualni predogledi namizne postavitve, pripravljeni za dokumentacijo. Pred oddajo jih lahko zamenjate z dejanskimi posnetki zaslona iz brskalnika, če izvajalec naloge zahteva izključno zajem delujoče strani.
+\begin{figure}[H]\centering\includegraphics[width=\textwidth]{domov.png}\caption{Domača stran SoloFit.}\label{fig:home}\end{figure}
+\begin{figure}[H]\centering\includegraphics[width=\textwidth]{funkcionalnosti.png}\caption{Podstran Funkcionalnosti.}\label{fig:features}\end{figure}
+\begin{figure}[H]\centering\includegraphics[width=\textwidth]{paketi.png}\caption{Podstran Paketi in cenik.}\label{fig:pricing}\end{figure}
+\begin{figure}[H]\centering\includegraphics[width=\textwidth]{onas.png}\caption{Podstran O nas.}\label{fig:about}\end{figure}
+\begin{figure}[H]\centering\includegraphics[width=\textwidth]{kontakt.png}\caption{Podstran Prenos in kontakt.}\label{fig:contact}\end{figure}
+\section{Objava na GitHub Pages}
+Workflow \texttt{.github/workflows/deploy.yml} se sproži ob spremembah HTML, CSS, JavaScript in slikovnih datotek na veji \texttt{main}. Za objavo je v nastavitvah repozitorija treba izbrati \textbf{Settings → Pages → GitHub Actions}. Po potisnitvi sprememb v \texttt{main} se v zavihku Actions preveri uspešen zaključek opravila. Dejanski URL objave je treba preveriti po prvem uspešnem zagonu.
+\section{Omejitve in nadaljnje izboljšave}
+Cene paketov so demonstracijske, ker uradni cenik ni bil podan. Povezavi App Store in Google Play, QR koda ter telefonska številka so nadomestni elementi. Kontaktni obrazec prikazuje lokalno potrditev in za dejansko dostavo sporočil potrebuje zaledno storitev. Pred produkcijsko objavo je treba dodati uradne povezave, podatke in funkcionalnost pošiljanja obrazca.
+\section{Zaključek}
+Spletna stran SoloFit sledi predloženim žičnim modelom in seznamu funkcionalnosti. Vse podstrani uporabljajo skupno oblikovanje in navigacijo, prilagojene so tudi manjšim zaslonom. Projekt vključuje GitHub Actions za avtomatizirano objavo in dokumentacijo za uporabo ter nadaljnji razvoj.
+\end{document}
