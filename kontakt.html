@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="sl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prenos in kontakt | SoloFit</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="nav-inner">
+      <a class="logo" href="index.html">Solo<span>Fit</span></a>
+      
+      <button class="menu-toggle" aria-label="Odpri navigacijo" aria-expanded="false">☰</button>
+      
+      <nav class="nav">
+        <a href="index.html">Domov</a>
+        <a href="funkcionalnosti.html">Funkcionalnosti</a>
+        <a href="paketi.html">Paketi</a>
+        <a href="onas.html">O nas</a>
+        <a class="active" href="kontakt.html">Kontakt</a>
+        <a class="nav-cta" href="#prenos">Prenesi aplikacijo</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <p class="breadcrumb">ZASLON 4 – PRENOS APLIKACIJE IN KONTAKT</p>
+
+    <!-- Sekcija: Prenos aplikacije -->
+    <section class="download-panel" id="prenos">
+      <div>
+        <p class="kicker">ZAČNI DANES</p>
+        <h1>Prenesi SoloFit</h1>
+        <p class="lead">Tvoj naslednji korak do bolj aktivnega življenjskega sloga je lahko že danes.</p>
+        
+        <div class="actions">
+          <a class="button light" href="#prenos" aria-label="App Store – predstavitvena povezava">App Store</a>
+          <a class="button light" href="#prenos" aria-label="Google Play – predstavitvena povezava">Google Play</a>
+        </div>
+        
+        <p class="small-note">Povezavi do trgovin bosta dodani ob uradni objavi aplikacije.</p>
+      </div>
+
+      <div class="qr-wrap">
+        <div class="qr" aria-label="Predstavitvena QR koda">
+          <i></i><i></i><i></i><i></i>
+          <i></i><i></i><i></i><i></i>
+          <i></i><i></i><i></i><i></i>
+          <i></i><i></i><i></i><i></i>
+        </div>
+        <small>QR KODA – PREDOGLED</small>
+      </div>
+    </section>
+
+    <section class="contact-section">
+      <div>
+        <p class="kicker">STOPI V STIK</p>
+        <h2>Kontaktiraj nas</h2>
+
+        <form id="contact-form">
+          <label for="name">Ime in priimek</label>
+          <input id="name" name="name" required autocomplete="name">
+
+          <label for="email">E-pošta</label>
+          <input id="email" name="email" type="email" placeholder="ime@primer.si" required autocomplete="email">
+
+          <label for="message">Sporočilo</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+
+          <label class="consent">
+            <input type="checkbox" required> Strinjam se z obdelavo osebnih podatkov.
+          </label>
+
+          <button class="button dark" type="submit">Pošlji</button>
+
+          <p class="form-status" role="status" aria-live="polite"></p>
+          <p class="small-note">
+            Predstavitveni obrazec: sporočilo se ne pošlje na strežnik, temveč se potrdi lokalno v brskalniku.
+          </p>
+        </form>
+      </div>
+
+      <aside class="contact-info">
+        <h3>SoloFit</h3>
+        <p>Maribor, Slovenija</p>
+        <p><a href="mailto:info@SoloFit.si">info@SoloFit.si</a></p>
+        <p>+386 123 455</p>
+
+        <div class="map-wrap">
+          <iframe
+            title="Lokacija – centar Maribora"
+            src="https://www.google.com/maps?q=Glavni+trg,+Maribor,+Slovenija&output=embed"
+            width="100%"
+            height="240"
+            style="border:0; border-radius:12px;"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="logo" href="index.html">Solo<span>Fit</span></a>
+
+      <div class="footer-links">
+        <a href="onas.html">O nas</a>
+        <a href="kontakt.html">Kontakt</a>
+        <a href="#prenos">Prenesi aplikacijo</a>
+      </div>
+
+      <div class="footer-bottom">
+        © 2026 SoloFit · Maribor, Slovenija · <a href="mailto:info@SoloFit.si">info@SoloFit.si</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
