@@ -43,5 +43,5 @@ Stran je sestavljena iz statičnih datotek (HTML, CSS, JS) in za zagon ne potreb
 | Vloga | Ime | GitHub uporabniško ime |
 |---|---|---|
 | Vodja | Dino Nuhanović | `@nouddy` |
-| Član | Mark Kac | `@mark-github-username` |
-| Član | Aleksa Kosanović | `@aleksa-github-username` |
+| Član | Mark Kac | `@InakMarke` |
+| Član | Aleksa Kosanović | `@dzengel3313` |
